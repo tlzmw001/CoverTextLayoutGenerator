@@ -1,0 +1,5 @@
+{
+  "name": "Cover Text Layout Generator",
+  "description": "A tool to generate cover text layouts with customizable parameters and HTML export.",
+  "requestFramePermissions": []
+}
